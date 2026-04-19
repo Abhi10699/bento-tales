@@ -1,4 +1,4 @@
-# Christmas Bento Card Generator
+# Bento Tales
 
 A full-stack application for generating "Bento" style cards. This project uses AI to create beautiful story telling cards with a modern dashboard-inspired layout.
 
